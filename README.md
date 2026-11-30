@@ -8,15 +8,25 @@ To write a program to predict the type of species of the Iris flower using the S
 
 ## Algorithm
 1.Load dataset 
+
 2.Quick EDA (head) 
+
 3.Select 2 features for plotting decision boundary (optional) and keep full feature set for training 
+
 4.Train-test split
+
 5.Scaling
+
 6.Train SGDClassifier as logistic regression
+
 7.Evaluation on test set
+
 8. Confusion matrix
+
 9.ROC curve
+
 10. Decision boundary plot (2 features) for visual learners
+
 
 ## Program:
 ```
